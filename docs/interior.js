@@ -26,11 +26,11 @@ export function createInterior({project,openExperience,isOpen}){
  sheet.innerHTML='<img class="contact-artwork" src="assets/contact/owner-poster.webp" alt="Say Hi — Yuqing Xiao. Email: shxiao1999@outlook.com. Call: 18880486610. Keep making crazy shit."><button id="contactCV" type="button" aria-label="View CV / 查看简历" aria-haspopup="dialog"></button><a class="poster-email" href="mailto:shxiao1999@outlook.com" aria-label="Email shxiao1999@outlook.com"></a><a class="poster-phone" href="tel:+8618880486610" aria-label="Call 18880486610"></a>';root.append(sheet);
  const cvDialog=document.createElement('dialog');cvDialog.id='cvDialog';cvDialog.setAttribute('aria-labelledby','cvTitle');
  cvDialog.innerHTML='<div class="cv-bar"><h2 id="cvTitle">CV</h2><button type="button" class="cv-close" aria-label="Close CV / 关闭简历">Close ×</button></div><div class="cv-content"><p class="cv-pending"></p></div>';document.body.append(cvDialog);
- // Set only after the owner supplies the intended CV; do not publish an older file.
- const cvFile=null;
+ // Owner-supplied CV, loaded only when the visitor opens the dialog.
+ const cvFile='assets/contact/CV.pdf';
  const cvButton=sheet.querySelector('#contactCV');
  cvButton.onclick=()=>{if(isOpen())return;document.dispatchEvent(new CustomEvent('v5-work-open'));document.dispatchEvent(new CustomEvent('v5-cv-open'));
-  const body=cvDialog.querySelector('.cv-content');if(cvFile){const frame=document.createElement('iframe');frame.src=cvFile;frame.title='CV';body.replaceChildren(frame);}else cvDialog.querySelector('.cv-pending').textContent=language==='zh'?'简历即将补充。':'CV coming soon.';
+  const body=cvDialog.querySelector('.cv-content');if(cvFile){const frame=document.createElement('iframe');frame.src=cvFile;frame.title='CV — Yuqing Xiao';const link=document.createElement('a');link.href=cvFile;link.target='_blank';link.rel='noopener';link.textContent=language==='zh'?'新窗口打开 / 下载简历':'Open / download CV';body.replaceChildren(frame,link);}else cvDialog.querySelector('.cv-pending').textContent=language==='zh'?'简历即将补充。':'CV coming soon.';
   cvDialog.showModal();};
  cvDialog.querySelector('.cv-close').onclick=()=>cvDialog.close();
  cvDialog.addEventListener('click',e=>{if(e.target===cvDialog){const r=cvDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)cvDialog.close();}});
