@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="route-start.js"></script><title>SHXIAO — Coast ride / v5</title><link rel="stylesheet" href="style.css?v=user-sync-1"></head>
+<body><div id="sceneLoading" role="status">Setting up the coast… / 正在布置街区…</div>
+<canvas id="world" aria-label="Three dimensional coastal skate route"></canvas>
+<canvas id="speedLines" aria-hidden="true"></canvas><div id="shade"></div><div id="grain"></div>
+<header><button id="menuToggle" aria-label="Toggle navigation" aria-expanded="true">Menu</button><img id="tag" src="assets/tag.png" alt="SHXIAO"><button id="language" aria-label="Switch to Chinese"><span>EN</span></button></header>
+<nav id="menu" aria-label="Journey"><button data-stop="0.365" data-section="about"><span data-en="About" data-zh="关于我">About</span></button><button data-stop="1" data-section="projects"><span data-en="Projects" data-zh="作品">Projects</span></button><button data-stop="1.33" data-section="experience"><span data-en="Experience" data-zh="经历">Experience</span></button><button data-stop="1.6" data-section="contact"><span data-en="Contact" data-zh="联系">Contact</span></button></nav>
+<section id="bottleLabel" aria-label="About me"><img src="assets/about/owner-label.webp" alt="About Me — Yuqing Xiao. Hey, I’m Leslie! I make things. Sometimes loud, sometimes weird. Animation, interaction, sound, and everything in between. Powered by music, skateboarding, and curiosity."></section>
+<div id="shopSign" aria-hidden="true"><img src="assets/tags/creative-archive.png" alt="Creative Archive"></div>
+<footer><button id="top" aria-label="Back to cover"><span aria-hidden="true">&#8593;</span> <span data-en="BACK TO COVER" data-zh="&#36820;&#22238;&#23553;&#38754;">BACK TO COVER</span></button></footer>
+<div id="progress" aria-hidden="true"></div><div id="notice" role="status"></div>
+<div id="fallback" hidden>WebGL is unavailable. Please open this preview in a browser with hardware acceleration.</div>
+<div id="scrollRoute" aria-hidden="true"></div>
+<script src="vendor/gsap.min.js"></script><script type="module" src="app.js?v=user-sync-1"></script>
+<link rel="stylesheet" href="ride.css?v=user-sync-1"><link rel="stylesheet" href="work-wall.css?v=user-sync-1"><link rel="stylesheet" href="interior.css?v=user-sync-1"><link rel="stylesheet" href="comic-coast.css?v=user-sync-1"></body></html>

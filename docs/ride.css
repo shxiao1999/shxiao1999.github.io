@@ -1,0 +1,121 @@
+/* The label is projected onto a real plane in the bottle, not a fixed UI card. */
+#scrollRoute{height:512.5vh}
+#speedLines{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#bottleLabel{left:0;top:0;width:200px;height:260px;min-height:0;transform-origin:0 0;padding:18px 12px;overflow:hidden;will-change:transform;backface-visibility:hidden}
+#bottleLabel h1{font-size:28px;margin:18px 0}
+#bottleLabel p{font-size:18px;line-height:1.3}
+#bottleLabel em{font-size:11px;margin-top:18px}
+body.away:not(.menu-open) #menu{visibility:hidden}
+body.menu-open #menu{visibility:visible}
+@media(max-width:600px){#bottleLabel{width:200px;height:260px;padding:18px 12px}#bottleLabel h1{font-size:28px}}
+
+#top{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.2;padding:12px 15px;border:1px solid #f5ead3;border-radius:3px;background:#25272bcc;color:#fff3dd;white-space:nowrap}#top>span:first-child{font-size:24px}
+
+::view-transition-old(root),::view-transition-new(root){animation-duration:420ms;animation-timing-function:linear}
+
+/* Keep original route units and add two shop reading stops. */
+#scrollRoute{height:760vh}
+
+/* Owner-designed label follows the existing bottle corner projection. */
+#bottleLabel{width:200px;height:285.38px;min-height:0;padding:0;border:0;background:none;box-shadow:none}
+#bottleLabel img{display:block;width:100%;height:100%;object-fit:contain}
+
+#bottleLabel{height:293.333px;background:#b4a48c;cursor:zoom-in}
+#bottleLabel:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#aboutZoom{position:fixed;inset:0;margin:auto;border:0;padding:0;background:transparent;max-width:94vw;max-height:94dvh;overflow:hidden;color:white}
+#aboutZoom::backdrop{background:#090d18d9}
+#aboutZoom button{display:flex;align-items:center;flex-direction:column;padding:0;cursor:zoom-out}
+#aboutZoom img{display:block;max-width:92vw;max-height:86dvh;width:auto;height:auto;object-fit:contain}
+#aboutZoom span{font:13px/1.5 Arial,sans-serif;padding:8px}
+
+/* Keep only the accessible click target above the textured bottle surface. */
+#bottleLabel{background:transparent}
+#bottleLabel>img{opacity:0}
+
+/* One final wheel gesture advances from Contact into the closing frame. */
+#scrollRoute{height:863.125vh}
+#rideEnding{position:fixed;inset:0;z-index:30;display:grid;place-items:center;pointer-events:none;color:#fff7e9}
+#rideEnding[hidden]{display:none}
+#rideEnding h1{margin:0;padding:24px;text-align:center;font:800 clamp(40px,7.5vw,108px)/1.05 'Bahnschrift Condensed','Arial Narrow',sans-serif;letter-spacing:-.035em;will-change:opacity,transform}
+body.ride-ended header,body.ride-ended footer,body.ride-ended #menu,body.ride-ended #observeMode,body.ride-ended #observeHint,body.ride-ended #resetView,body.ride-ended #progress{visibility:hidden}
+
+/* Compact red language badge; keep the remaining footer control at the right. */
+#language{width:50px;height:50px;top:26px}
+#language:before{inset:3px;background:#d92332}
+#language span{font-size:20px}
+footer{justify-content:flex-end}
+@media(max-width:600px){#language{width:44px;height:44px;top:20px}#language span{font-size:18px}}
+
+/* Native cursor tracking stays precise without a delayed animation loop. */
+#progress{top:0;bottom:auto}
+@media(hover:hover) and (pointer:fine){
+ body,body button,body a,#world,#bottleLabel,#contactCV,dialog::backdrop{cursor:url('assets/ui/cursor-circle.svg?v=solid') 14 14,auto!important}
+}
+
+/* Route annotations sit directly under their stops on the top progress line. */
+#menuToggle{display:none!important}
+body #menu,body.away #menu,body.menu-open #menu{position:fixed;left:0;top:9px;width:100%;height:96px;display:block;opacity:1;transform:none;visibility:visible;pointer-events:none;margin:0;z-index:8}
+body #menu button{position:absolute;left:var(--route-stop);top:0;transform:translateX(-50%);min-width:0;padding:9px 5px;font:600 clamp(10px,1.05vw,14px)/1.1 Arial,'Microsoft YaHei',sans-serif;letter-spacing:.025em;text-transform:uppercase;white-space:nowrap;text-align:center;color:#fff7e9;text-shadow:0 1px 4px #0008;pointer-events:auto}
+body #menu button:before{display:none}
+body #menu button:after{content:'';position:absolute;left:50%;top:-6px;width:1px;height:6px;background:#fff7e980}
+body #menu button.current,body #menu button:hover{color:#c3ff00}
+body #menu button.current:after{background:#c3ff00}
+body #menu button img,body #menu button:hover img,body #menu button:focus-visible img{left:50%;top:31px;width:clamp(78px,11vw,142px);height:58px;object-fit:contain;opacity:0;transform:translateX(-50%);filter:drop-shadow(0 2px 3px #0005);pointer-events:none;transition:opacity .2s}
+body #menu button.current img,body #menu button.current:hover img{opacity:1}
+body.ride-ended #menu{visibility:hidden}
+@media(max-width:600px){body #menu button{font-size:9px;letter-spacing:0;padding-inline:2px}body #menu button img{width:83px;height:44px;top:29px}#language{top:58px}}
+
+body.away:not(.menu-open) #menu{visibility:visible}
+body.ride-ended #menu{visibility:hidden!important}
+
+/* Owner reference: four equal headings on a colour band with large lime tags. */
+body #menu,body.away #menu,body.menu-open #menu{left:24px;top:16px;width:calc(100% - 112px);height:44px;background:linear-gradient(100deg,#ff00a6 0%,#7500b9 31%,#0808a2 65%,#050506 100%);overflow:visible}
+body #menu button{left:0;top:0;width:25%;height:44px;transform:none;padding:6px 3px;display:grid;place-items:center;font:900 clamp(16px,2vw,29px)/1 Impact,'Bahnschrift Condensed','Arial Narrow',sans-serif;letter-spacing:0;text-shadow:none;color:#fff7e9}
+body #menu button[data-section="projects"]{left:25%}
+body #menu button[data-section="experience"]{left:50%}
+body #menu button[data-section="contact"]{left:75%}
+body #menu button.current,body #menu button:hover{color:white}
+body #menu button img{display:none!important}
+body #menu button:after{left:50%;top:56px;width:min(19vw,230px);height:155px;transform:translateX(-50%);background:#c3ff00;mask:var(--hand-tag) center top/contain no-repeat;-webkit-mask:var(--hand-tag) center top/contain no-repeat;pointer-events:none}
+body #menu button.current:after{background:#c3ff00}
+#menu [data-section="about"]{--hand-tag:url('assets/runtime/tag-whos-this.webp')}
+#menu [data-section="projects"]{--hand-tag:url('assets/runtime/tag-my-shit.webp')}
+#menu [data-section="experience"]{--hand-tag:url('assets/runtime/tag-on-tour.webp')}
+#menu [data-section="contact"]{--hand-tag:url('assets/runtime/tag-hola.webp')}
+#tag{top:225px}
+#language{top:16px}
+@media(max-width:700px){
+ body #menu,body.away #menu,body.menu-open #menu{left:10px;top:12px;width:calc(100% - 72px);height:34px}
+ body #menu button{height:34px;font-size:clamp(11px,2.7vw,18px);padding:4px 1px}
+ body #menu button:after{top:46px;width:calc(100% - 8px);height:95px}
+ #tag{top:160px}#language{top:12px;right:12px}
+}
+
+/* Only the current route section displays its handwritten tag. */
+body #menu button:after{opacity:0;transition:opacity .2s}
+body #menu button.current:after{opacity:1}
+
+/* Full-bleed route band; each quarter shares the progress indicator's section. */
+body #menu,body.away #menu,body.menu-open #menu{left:0;top:0;width:100%;border-radius:0}
+#progress{z-index:12;top:0;left:0}
+#language{top:62px;right:18px}
+@media(max-width:700px){body #menu,body.away #menu,body.menu-open #menu{left:0;top:0;width:100%}#language{top:49px;right:10px}}
+
+/* Reference: a thin gradient progress line above unboxed navigation labels. */
+#progress{height:5px;background:linear-gradient(100deg,#ff00a6 0%,#7500b9 31%,#0808a2 65%,#050506 100%);background-size:100vw 100%;background-repeat:no-repeat}
+body #menu,body.away #menu,body.menu-open #menu{top:8px;background:transparent}
+@media(max-width:700px){body #menu,body.away #menu,body.menu-open #menu{top:8px;background:transparent}}
+
+/* Soft opacity easing as the active route tag changes. */
+body #menu button:after{transition:opacity .65s cubic-bezier(.22,1,.36,1);will-change:opacity}
+@media(prefers-reduced-motion:reduce){body #menu button:after{transition:none}}
+
+/* The opening identity is now painted into the road. */
+#tag{display:none}
+
+/* Opening composition supplied by the owner. */
+#coverIntro{position:fixed;inset:0;pointer-events:none;z-index:2}
+#coverIntro[hidden]{display:none}
+#coverIntro .intro-logo{position:absolute;left:50%;top:39%;transform:translate(-50%,-50%);width:min(82vw,1050px);height:auto;max-height:46vh;object-fit:contain;will-change:opacity}
+#coverIntro .intro-signature{position:absolute;right:12%;top:52%;width:min(23vw,280px);height:16vh;object-fit:contain;will-change:opacity}
+@media(max-width:600px){#coverIntro .intro-logo{width:88vw;top:39%}#coverIntro .intro-signature{right:9%;top:52%;width:27vw}}

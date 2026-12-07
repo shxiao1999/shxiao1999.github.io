@@ -1,0 +1,6874 @@
+{
+  "revision": "user-blender-sync-1",
+  "parts": [
+    {
+      "file": "part-00.bin",
+      "texture": "texture-00.jpg",
+      "crop": true,
+      "triangles": 248,
+      "interior": false
+    },
+    {
+      "file": "part-01.bin",
+      "texture": "texture-01.jpg",
+      "crop": false,
+      "triangles": 2904,
+      "interior": false
+    },
+    {
+      "file": "part-02.bin",
+      "texture": "texture-02.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-03.bin",
+      "texture": "texture-03.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-04.bin",
+      "texture": "texture-04.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-05.bin",
+      "texture": "texture-05.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-06.bin",
+      "texture": "texture-06.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-07.bin",
+      "texture": "texture-07.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-08.bin",
+      "texture": "texture-08.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-09.bin",
+      "texture": "texture-09.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-10.bin",
+      "texture": "texture-10.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-11.bin",
+      "texture": "texture-11.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-12.bin",
+      "texture": "texture-12.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-13.bin",
+      "texture": "texture-13.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-14.bin",
+      "texture": "texture-14.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-15.bin",
+      "texture": "texture-15.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-16.bin",
+      "texture": "texture-16.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-17.bin",
+      "texture": "texture-17.jpg",
+      "crop": false,
+      "triangles": 4816,
+      "interior": false
+    },
+    {
+      "file": "part-18.bin",
+      "texture": "texture-18.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-19.bin",
+      "texture": "texture-19.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-20.bin",
+      "texture": "texture-20.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-21.bin",
+      "texture": "texture-21.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-22.bin",
+      "texture": "texture-22.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-23.bin",
+      "texture": "texture-23.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-24.bin",
+      "texture": "texture-24.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-25.bin",
+      "texture": "texture-25.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-26.bin",
+      "texture": "texture-26.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-27.bin",
+      "texture": "texture-27.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-28.bin",
+      "texture": "texture-28.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-29.bin",
+      "texture": "texture-29.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-30.bin",
+      "texture": "texture-30.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-31.bin",
+      "texture": "texture-31.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-32.bin",
+      "texture": "texture-32.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-33.bin",
+      "texture": "texture-33.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": true
+    },
+    {
+      "file": "part-34.bin",
+      "texture": "texture-34.jpg",
+      "crop": false,
+      "triangles": 4816,
+      "interior": false
+    },
+    {
+      "file": "part-35.bin",
+      "texture": "texture-35.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-36.bin",
+      "texture": "texture-36.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-37.bin",
+      "texture": "texture-37.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    },
+    {
+      "file": "part-38.bin",
+      "texture": "texture-38.jpg",
+      "crop": false,
+      "triangles": 2408,
+      "interior": false
+    }
+  ],
+  "staticTriangles": 300036,
+  "bottleTriangles": 15652,
+  "completeTriangles": 60640,
+  "photos": 33,
+  "buildingZ": [
+    27.029666900634766,
+    15.029667854309082,
+    3.0296669006347656,
+    -39.967498779296875,
+    -52.0,
+    -66.0
+  ],
+  "objects": [
+    {
+      "name": "User halfpipe - graffiti concrete",
+      "triangles": 842
+    },
+    {
+      "name": "skateboard:Skateboard_untextured1:Mesh_Sk_black_0",
+      "triangles": 54128
+    },
+    {
+      "name": "photo-deck-0 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-1 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-2 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-3 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-4 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-5 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-6 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-7 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-8 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-9 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-10 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-11 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-12 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-13 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-14 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-15 - left",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-16 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-17 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-18 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-19 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-20 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-21 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-22 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-23 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-24 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-25 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-26 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-27 - right",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-28 - front",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-29 - front",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-30 - front",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-31 - front",
+      "triangles": 5824
+    },
+    {
+      "name": "photo-deck-32 - front",
+      "triangles": 5824
+    },
+    {
+      "name": "Supplied complete skateboard",
+      "triangles": 60640
+    },
+    {
+      "name": "About bottle - spare prop",
+      "triangles": 796
+    },
+    {
+      "name": "Road surface 1",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 2",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 3",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 4",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 5",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 6",
+      "triangles": 2
+    },
+    {
+      "name": "Pavement or ground strip 22",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 23",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 24",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 25",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 26",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 27",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 28",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 29",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 30",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 31",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 32",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 33",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 34",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 35",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 36",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 37",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 38",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 39",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 40",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 41",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 42",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 43",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 44",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 45",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 46",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 47",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 48",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 49",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 50",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 51",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 52",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 53",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 54",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 55",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 56",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 57",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 58",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 59",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 60",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 61",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 62",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 63",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 64",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 65",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 66",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 67",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 68",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 69",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 70",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 71",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 72",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 73",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 74",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 75",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 76",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 77",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 78",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 79",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 80",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 81",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 82",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 83",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 84",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 85",
+      "triangles": 2
+    },
+    {
+      "name": "Pavement or ground strip 113",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 114",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 115",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 116",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 117",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 118",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 119",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 120",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 121",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 122",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 123",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 124",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 125",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 126",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 127",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 128",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 129",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 130",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 131",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 132",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 133",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 134",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 135",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 136",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 137",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 138",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 139",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 140",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 141",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 142",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 143",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 144",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 145",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 146",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 147",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 148",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 149",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 150",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 151",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 152",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 153",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 154",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 155",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 156",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 157",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 158",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 159",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 160",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 161",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 162",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 650",
+      "triangles": 12
+    },
+    {
+      "name": "Pavement or ground strip 1973",
+      "triangles": 12
+    },
+    {
+      "name": "Sea water",
+      "triangles": 10
+    },
+    {
+      "name": "Distant coastal hills",
+      "triangles": 14
+    },
+    {
+      "name": "Palm tree 0086",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0087",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0088",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0089",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0090",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0091",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0092",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0093",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0094",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0095",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0096",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0097",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0098",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0099",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0100",
+      "triangles": 4196
+    },
+    {
+      "name": "Palm tree 0101",
+      "triangles": 4196
+    },
+    {
+      "name": "Building 0107",
+      "triangles": 2020
+    },
+    {
+      "name": "Building 0108",
+      "triangles": 3160
+    },
+    {
+      "name": "Building 0109",
+      "triangles": 2828
+    },
+    {
+      "name": "Building 0110",
+      "triangles": 1896
+    },
+    {
+      "name": "Building 0111",
+      "triangles": 2540
+    },
+    {
+      "name": "Building 0112",
+      "triangles": 3908
+    },
+    {
+      "name": "Building 2070",
+      "triangles": 1224
+    },
+    {
+      "name": "Building 2071",
+      "triangles": 2080
+    },
+    {
+      "name": "Bicycle 22",
+      "triangles": 1020
+    },
+    {
+      "name": "Bicycle -46",
+      "triangles": 1020
+    },
+    {
+      "name": "Car 2569",
+      "triangles": 1400
+    },
+    {
+      "name": "Street lamp 0102",
+      "triangles": 96
+    },
+    {
+      "name": "Street lamp 0103",
+      "triangles": 96
+    },
+    {
+      "name": "Street lamp 0104",
+      "triangles": 96
+    },
+    {
+      "name": "Street lamp 0105",
+      "triangles": 96
+    },
+    {
+      "name": "Street lamp 0106",
+      "triangles": 96
+    },
+    {
+      "name": "Planter 13.8 2.1",
+      "triangles": 220
+    },
+    {
+      "name": "Planter 22 -10",
+      "triangles": 220
+    },
+    {
+      "name": "Planter 24 -24",
+      "triangles": 220
+    },
+    {
+      "name": "Trash bin 19",
+      "triangles": 108
+    },
+    {
+      "name": "Trash bin 32",
+      "triangles": 108
+    },
+    {
+      "name": "Trash bin -38",
+      "triangles": 108
+    },
+    {
+      "name": "Trash bin -53",
+      "triangles": 108
+    },
+    {
+      "name": "Bench 24",
+      "triangles": 336
+    },
+    {
+      "name": "Bench -15",
+      "triangles": 336
+    },
+    {
+      "name": "Bench -15.001",
+      "triangles": 336
+    },
+    {
+      "name": "Block detail 7",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 644",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 645",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 646",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 647",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 648",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 649",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 651",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 652",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 653",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 654",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 655",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 656",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 657",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 658",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 659",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 660",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 661",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 662",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 663",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 664",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 665",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 666",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 667",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 668",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 669",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 670",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 671",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 672",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 673",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 674",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 675",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 676",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 677",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 678",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 679",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 680",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 681",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 682",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 683",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 684",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 685",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 686",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 687",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 688",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 689",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 690",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 691",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 692",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 693",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 694",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 695",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 696",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 697",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 698",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 699",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 700",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 701",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 702",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 703",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 704",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 705",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 706",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 707",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 708",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 709",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 710",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 711",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 712",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 713",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 714",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 715",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 716",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 717",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 718",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 719",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 720",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 721",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 722",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 723",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 724",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 725",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 726",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 727",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 728",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 729",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 730",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 731",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 732",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 733",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 734",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 735",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 736",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 737",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 738",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 739",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 740",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 741",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 742",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 743",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 744",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 745",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 746",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 747",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 748",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 749",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 750",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 751",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 752",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 753",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 754",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 755",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 756",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 757",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 758",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 759",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 760",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 761",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 762",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 763",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 764",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 765",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 766",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 767",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 768",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 769",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 770",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 771",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 772",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 773",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 774",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 775",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 776",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 777",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 778",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 779",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 780",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 781",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 782",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 783",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 784",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 785",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 786",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 787",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 788",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 789",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 790",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 791",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 792",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 793",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 794",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 795",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 796",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 797",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 798",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 799",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 800",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 801",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 802",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 803",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 804",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 805",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 806",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 807",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 808",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 809",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 810",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 811",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 812",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 813",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 814",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 815",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 816",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 817",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 818",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 819",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 820",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 821",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 822",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 823",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 824",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 825",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 826",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 827",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 828",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 829",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 830",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 831",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 832",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 833",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 834",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 835",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 836",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 837",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 838",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 839",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 840",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 841",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 842",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 843",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 844",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 845",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 846",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 847",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 848",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 849",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 850",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 851",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 852",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 853",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 854",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 855",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 856",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 857",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 858",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 859",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 860",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 861",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 862",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 863",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 864",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 865",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 866",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 867",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 868",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 869",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 870",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 871",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 872",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 873",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 874",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 875",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 876",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 877",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 878",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 879",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 880",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 881",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 882",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 883",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 884",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 885",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 886",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 887",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 888",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 889",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 890",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 891",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 892",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 893",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 894",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 895",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 896",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 897",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 898",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 899",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 900",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 901",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 902",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 903",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 904",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 905",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 906",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 907",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 908",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 909",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 910",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 911",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 912",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 913",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 914",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 915",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 916",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 917",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 918",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 919",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 920",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 921",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 922",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 923",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 924",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 925",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 926",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 927",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 928",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 929",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 930",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 931",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 932",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 933",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 934",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 935",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 936",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 937",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 938",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 939",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 940",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 941",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 942",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 943",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 944",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 945",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 946",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 947",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 948",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 949",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 950",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 951",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 952",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 953",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 954",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 955",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 956",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 957",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 958",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 959",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 960",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 961",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 962",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 963",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 964",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 965",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 966",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 967",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 968",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 969",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 970",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 971",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 972",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 973",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 974",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 975",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 976",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 977",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 978",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 979",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 980",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 981",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 982",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 983",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 984",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 985",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 986",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 987",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 988",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 989",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 990",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 991",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 992",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 993",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 994",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 995",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 996",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 997",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 998",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 999",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 1000",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 1001",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 1002",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 1003",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 1004",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 1165",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 1167",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 1332",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 1334",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 1499",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 1501",
+      "triangles": 2
+    },
+    {
+      "name": "Pipe or fixture 1506",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 1507",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 1508",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1509",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1510",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1511",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1512",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1513",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1514",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1515",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1516",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1517",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1518",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1519",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1520",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1521",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1522",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1523",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1524",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1525",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1526",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1527",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1528",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1529",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1530",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1531",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1532",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1533",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1534",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1535",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1536",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 1537",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 1538",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1539",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1540",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1541",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1542",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1543",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1544",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1545",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1546",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1547",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1548",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1549",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1550",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1551",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1552",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1553",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1554",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1555",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1556",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1557",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1558",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1559",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1560",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1561",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1562",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1563",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1564",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1565",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1566",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 1567",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 1568",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1569",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1570",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1571",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1572",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1573",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1574",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1575",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1576",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1577",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1578",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1579",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1580",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1581",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1582",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1583",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1584",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1585",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1586",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1587",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1588",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1589",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1590",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1591",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1592",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1593",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1594",
+      "triangles": 20
+    },
+    {
+      "name": "Pipe or fixture 1595",
+      "triangles": 20
+    },
+    {
+      "name": "Block detail 1596",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1597",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1598",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1599",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1600",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1601",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1602",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1603",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1604",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1605",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1606",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1607",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1608",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1609",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1610",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1611",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1612",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1613",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1614",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1615",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1616",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1617",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1618",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1619",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1620",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1621",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1622",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1623",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1624",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1625",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1626",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1627",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1628",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1629",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1630",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1631",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1632",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1633",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1634",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1635",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1636",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1637",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1638",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1639",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1640",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1641",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1642",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1643",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1644",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1645",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1646",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1647",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1648",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1649",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1650",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1651",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1652",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1653",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1654",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1655",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1656",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1657",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1658",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1659",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1660",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1661",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1662",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1663",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1664",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1665",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1666",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1667",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1668",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1669",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1670",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1671",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1672",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1673",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1674",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1675",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1676",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1677",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1678",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1679",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1680",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1681",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1682",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1683",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1684",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1685",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1686",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1687",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1688",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1689",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1690",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1691",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1692",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1693",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1694",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1695",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1696",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1697",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1698",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1699",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1700",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1701",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1702",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1703",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1704",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1705",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1706",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1707",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1708",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1709",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1710",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1711",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1712",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1713",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1714",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1715",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1716",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1717",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1718",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1719",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1720",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1721",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1722",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1723",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1724",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1725",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1726",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1727",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1728",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1729",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1730",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1731",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1732",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1733",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1734",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1735",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1736",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1737",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1738",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1739",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1740",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1741",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1742",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1743",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1744",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1745",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1746",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1747",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1748",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1749",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1750",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1751",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1752",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1753",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1754",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1755",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1756",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1757",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1758",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1759",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1760",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1761",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1762",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1763",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1764",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1765",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1766",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1767",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1768",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1769",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1770",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1771",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1772",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1773",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1774",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1775",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1776",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1777",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1778",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1779",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1780",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1781",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1782",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1783",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1784",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1785",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1786",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1787",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1788",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1789",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1790",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1791",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1792",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1793",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1794",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1795",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1796",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1797",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1798",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1799",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1800",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1801",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1802",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1803",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1804",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1805",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1806",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1807",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1808",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1809",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1810",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1811",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1812",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1813",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1814",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1815",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1816",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1817",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1818",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1819",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1820",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1821",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1822",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1823",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1824",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1825",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1826",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1827",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1828",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1829",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1830",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1831",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1832",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1833",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1834",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1835",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1836",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1837",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1838",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1839",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1840",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1841",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1842",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1843",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1844",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1845",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1846",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1847",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1848",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1849",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1850",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1851",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1852",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1853",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1854",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1855",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1856",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1857",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1858",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1859",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1860",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1861",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1862",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1863",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1864",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1865",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1866",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1867",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1868",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1869",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1870",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1871",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1872",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1873",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1874",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1875",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1876",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1877",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1878",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1879",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1880",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1881",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1882",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1883",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1884",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1885",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1886",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1887",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1888",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1889",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1890",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1891",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1892",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1893",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1894",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1895",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1896",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1897",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1898",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1899",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1900",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1901",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1902",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1903",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1904",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1905",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1906",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1907",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1908",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1909",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1910",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1911",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1912",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1913",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1914",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1915",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1916",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1917",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1918",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1919",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1920",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1921",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1922",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1923",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1924",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1925",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1926",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1927",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1928",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1929",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1930",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1931",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1932",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1933",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1934",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1935",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1936",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1937",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1938",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1939",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1940",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1941",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1942",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1943",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1944",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1945",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1946",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1947",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1948",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1949",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1950",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1951",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1952",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1953",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1954",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1955",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1956",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1957",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1958",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1959",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1960",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1961",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1962",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1963",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1964",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1965",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1966",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1967",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1968",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1969",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1970",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1971",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1972",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1974",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1975",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1976",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1977",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1978",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1979",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1980",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1981",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1982",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1983",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1984",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1985",
+      "triangles": 12
+    },
+    {
+      "name": "Window deck 2570",
+      "triangles": 5824
+    },
+    {
+      "name": "Block detail 1992",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1993",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1994",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1995",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1996",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1997",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1998",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 1999",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2000",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2001",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2002",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2003",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2004",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2005",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2006",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2007",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2008",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2009",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2010",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2011",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2012",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2013",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2014",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2015",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2016",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2017",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2018",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2019",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2020",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2021",
+      "triangles": 12
+    },
+    {
+      "name": "Store door 2022",
+      "triangles": 240
+    },
+    {
+      "name": "Store door 2023",
+      "triangles": 240
+    },
+    {
+      "name": "Block detail 2024",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2025",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2026",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2027",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2028",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2029",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2030",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2031",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2032",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2033",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2034",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2035",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2036",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2037",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2038",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2039",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2040",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2041",
+      "triangles": 64
+    },
+    {
+      "name": "Pipe or fixture 2042",
+      "triangles": 64
+    },
+    {
+      "name": "Pipe or fixture 2043",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2044",
+      "triangles": 64
+    },
+    {
+      "name": "Pipe or fixture 2045",
+      "triangles": 64
+    },
+    {
+      "name": "Pipe or fixture 2046",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2047",
+      "triangles": 64
+    },
+    {
+      "name": "Pipe or fixture 2048",
+      "triangles": 64
+    },
+    {
+      "name": "Block detail 2049",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2050",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2051",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2052",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2053",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2054",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2055",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2056",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2057",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2058",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2059",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2060",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2061",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2062",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2063",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2064",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2065",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2066",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2067",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2068",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2069",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2072",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2073",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2074",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2075",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2076",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2077",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2078",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2079",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2080",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2081",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2082",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2083",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2084",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2085",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2086",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2087",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2088",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2089",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2090",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2091",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2092",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2093",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2094",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2095",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2096",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2097",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2098",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2099",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2100",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2101",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2102",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2103",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2104",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2105",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2106",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2107",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2108",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2109",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2110",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2111",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2112",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2113",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2114",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2115",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2116",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2117",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2118",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2119",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2120",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2121",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2122",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2123",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2124",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2125",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2126",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2127",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2128",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2129",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2130",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2131",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2132",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2133",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2134",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2135",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2136",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2137",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2138",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2139",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2140",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2141",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2142",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2143",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2144",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2145",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2146",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2147",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2148",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2149",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2150",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2151",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2152",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2153",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2154",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2155",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2156",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2157",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2158",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2159",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2160",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2161",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2162",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2163",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2164",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2165",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2166",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2167",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2168",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2169",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2170",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2171",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2172",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2173",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2174",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2175",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2176",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2177",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2178",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2179",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2180",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2181",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2182",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2183",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2184",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2185",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2186",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2187",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2188",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2189",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2190",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2191",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2192",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2193",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2194",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2195",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2196",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2197",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2198",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2199",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2200",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2201",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2202",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2203",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2204",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2205",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2206",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2207",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2208",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2209",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2210",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2211",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2212",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2213",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2214",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2215",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2216",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2217",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2218",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2219",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2220",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2221",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2222",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2223",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2224",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2225",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2226",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2227",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2228",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2229",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2230",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2231",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2232",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2233",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 2234",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2235",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2236",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2237",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2238",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2239",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2240",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 2241",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2242",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2243",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2244",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2245",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 2246",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2247",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2248",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2249",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2250",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 2251",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2252",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2253",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2254",
+      "triangles": 28
+    },
+    {
+      "name": "Pipe or fixture 2255",
+      "triangles": 28
+    },
+    {
+      "name": "Block detail 2256",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2257",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2258",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2259",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2260",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2261",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2262",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2263",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2264",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2265",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2266",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2267",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2268",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2269",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2270",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2271",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2272",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2273",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2274",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2275",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2276",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2277",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2278",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2279",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2280",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2281",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2282",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2283",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2284",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2285",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2286",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2287",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2288",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2289",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2290",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2291",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2292",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2293",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2294",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2295",
+      "triangles": 36
+    },
+    {
+      "name": "Pipe or fixture 2296",
+      "triangles": 36
+    },
+    {
+      "name": "Panel detail 2297",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2298",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2299",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2300",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2301",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2302",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2303",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2304",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2305",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2306",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2307",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2308",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2309",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2310",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2311",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2312",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2313",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2314",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2315",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2316",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2317",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2318",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2319",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2320",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2321",
+      "triangles": 24
+    },
+    {
+      "name": "Pipe or fixture 2322",
+      "triangles": 24
+    },
+    {
+      "name": "Panel detail 2323",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2324",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2325",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2326",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2327",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2328",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2329",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2330",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2331",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2332",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2333",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2334",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2335",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2336",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2337",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2338",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2339",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2340",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2341",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2342",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2343",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2344",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2345",
+      "triangles": 2
+    },
+    {
+      "name": "Block detail 2346",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2347",
+      "triangles": 24
+    },
+    {
+      "name": "Pipe or fixture 2348",
+      "triangles": 24
+    },
+    {
+      "name": "Pipe or fixture 2349",
+      "triangles": 96
+    },
+    {
+      "name": "Pipe or fixture 2350",
+      "triangles": 96
+    },
+    {
+      "name": "Block detail 2351",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2352",
+      "triangles": 96
+    },
+    {
+      "name": "Pipe or fixture 2353",
+      "triangles": 96
+    },
+    {
+      "name": "Block detail 2354",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2355",
+      "triangles": 96
+    },
+    {
+      "name": "Pipe or fixture 2356",
+      "triangles": 96
+    },
+    {
+      "name": "Block detail 2357",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2358",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2359",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2360",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2361",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2362",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2363",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2364",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2365",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2366",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2367",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2368",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2369",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2370",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2371",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2372",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2373",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2374",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2375",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2376",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2377",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2378",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2379",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2380",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2381",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2382",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2383",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2384",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2385",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2386",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2387",
+      "triangles": 12
+    },
+    {
+      "name": "Block detail 2388",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2389",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2390",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2391",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2392",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2393",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2394",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2395",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2396",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2397",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2398",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2399",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2400",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2401",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2402",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2403",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2404",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2405",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2406",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2407",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2408",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2409",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2410",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2411",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2412",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2413",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2414",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2415",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2416",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2417",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2418",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2419",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2420",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2421",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2422",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2423",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2424",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2425",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2426",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2427",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2428",
+      "triangles": 1
+    },
+    {
+      "name": "Pipe or fixture 2429",
+      "triangles": 128
+    },
+    {
+      "name": "Pipe or fixture 2430",
+      "triangles": 80
+    },
+    {
+      "name": "Pipe or fixture 2431",
+      "triangles": 32
+    },
+    {
+      "name": "Pipe or fixture 2432",
+      "triangles": 32
+    },
+    {
+      "name": "Panel detail 2433",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2434",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2435",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2436",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2437",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2438",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2439",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2440",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2441",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2442",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2443",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2444",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2445",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2446",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2447",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2448",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2449",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2450",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2451",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2452",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2453",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2454",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2455",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2456",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2457",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2458",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2459",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2460",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2461",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2462",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2463",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2464",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2465",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2466",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2467",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2468",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2469",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2470",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2471",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2472",
+      "triangles": 1
+    },
+    {
+      "name": "Pipe or fixture 2473",
+      "triangles": 128
+    },
+    {
+      "name": "Pipe or fixture 2474",
+      "triangles": 80
+    },
+    {
+      "name": "Pipe or fixture 2475",
+      "triangles": 32
+    },
+    {
+      "name": "Pipe or fixture 2476",
+      "triangles": 32
+    },
+    {
+      "name": "Panel detail 2477",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2478",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2479",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2480",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2481",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2482",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2483",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2484",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2485",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2486",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2487",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2488",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2489",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2490",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2491",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2492",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2493",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2494",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2495",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2496",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2497",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2498",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2499",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2500",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2501",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2502",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2503",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2504",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2505",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2506",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2507",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2508",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2509",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2510",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2511",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2512",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2513",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2514",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2515",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2516",
+      "triangles": 1
+    },
+    {
+      "name": "Pipe or fixture 2517",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 2518",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2519",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 2520",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2521",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 2522",
+      "triangles": 12
+    },
+    {
+      "name": "Pipe or fixture 2523",
+      "triangles": 36
+    },
+    {
+      "name": "Block detail 2524",
+      "triangles": 12
+    },
+    {
+      "name": "Panel detail 2525",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2526",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2527",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2528",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2529",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2530",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2531",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2532",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2533",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2534",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2535",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2536",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2537",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2538",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2539",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2540",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2541",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2542",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2543",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2544",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2545",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2546",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2547",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2548",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2549",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2550",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2551",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2552",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2553",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2554",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2555",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2556",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2557",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2558",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2559",
+      "triangles": 1
+    },
+    {
+      "name": "Panel detail 2560",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2561",
+      "triangles": 2
+    },
+    {
+      "name": "Panel detail 2562",
+      "triangles": 2
+    },
+    {
+      "name": "Surface detail 2563",
+      "triangles": 1
+    },
+    {
+      "name": "Surface detail 2564",
+      "triangles": 1
+    },
+    {
+      "name": "Pipe or fixture 2565",
+      "triangles": 80
+    },
+    {
+      "name": "Pipe or fixture 2566",
+      "triangles": 80
+    },
+    {
+      "name": "Pipe or fixture 2567",
+      "triangles": 24
+    },
+    {
+      "name": "Panel detail 2568",
+      "triangles": 2
+    },
+    {
+      "name": "Window deck 2570.001",
+      "triangles": 5824
+    },
+    {
+      "name": "Window deck 2570.002",
+      "triangles": 5824
+    },
+    {
+      "name": "Window deck 2570.003",
+      "triangles": 5824
+    },
+    {
+      "name": "Window deck 2570.004",
+      "triangles": 5824
+    },
+    {
+      "name": "Window deck 2570.005",
+      "triangles": 5824
+    },
+    {
+      "name": "Right hand - curved fingers and opposing thumb",
+      "triangles": 17288
+    },
+    {
+      "name": "Fingernail 0",
+      "triangles": 114
+    },
+    {
+      "name": "Fingernail 1",
+      "triangles": 114
+    },
+    {
+      "name": "Fingernail 2",
+      "triangles": 114
+    },
+    {
+      "name": "Fingernail 3",
+      "triangles": 114
+    }
+  ],
+  "images": {
+    "skatepark-reference.jpg": "texture-00.jpg",
+    "Image_0": "texture-01.jpg",
+    "photo-deck-0.jpg": "texture-02.jpg",
+    "photo-deck-1.jpg": "texture-03.jpg",
+    "photo-deck-2.jpg": "texture-04.jpg",
+    "photo-deck-3.jpg": "texture-05.jpg",
+    "photo-deck-4.jpg": "texture-06.jpg",
+    "c683ceb1fddc080fdd042d134c41dd5e.jpg": "texture-07.jpg",
+    "photo-deck-6.jpg": "texture-08.jpg",
+    "photo-deck-7.jpg": "texture-09.jpg",
+    "photo-deck-8.jpg": "texture-10.jpg",
+    "photo-deck-9.jpg": "texture-11.jpg",
+    "photo-deck-10.jpg": "texture-12.jpg",
+    "c834debc8e48ad7ebf825ee27cbb7401.jpg": "texture-13.jpg",
+    "15bfb854c2038d2f28abc5d4c3ac1b1e.png": "texture-14.jpg",
+    "photo-deck-13.jpg": "texture-15.jpg",
+    "photo-deck-14.jpg": "texture-16.jpg",
+    "845c4e3521bf979c6224b49866d3cf94.jpg": "texture-17.jpg",
+    "photo-deck-16.jpg": "texture-18.jpg",
+    "photo-deck-17.jpg": "texture-19.jpg",
+    "photo-deck-18.jpg": "texture-20.jpg",
+    "photo-deck-19.jpg": "texture-21.jpg",
+    "photo-deck-20.jpg": "texture-22.jpg",
+    "5236c8d7ad6f1911b89d196d4c1e56e8.png": "texture-23.jpg",
+    "6229531354536098a57e3cd244b3925a.jpg": "texture-24.jpg",
+    "photo-deck-24.jpg": "texture-25.jpg",
+    "1f61b9afbda7cf54201834ab8995cae9.jpg": "texture-26.jpg",
+    "b6d646765cc595d3a89161ef36f0c823.jpg": "texture-27.jpg",
+    "17d15797033df2dbdb7b273a8b6b4349.jpg": "texture-28.jpg",
+    "photo-deck-28.jpg": "texture-29.jpg",
+    "photo-deck-29.jpg": "texture-30.jpg",
+    "photo-deck-30.jpg": "texture-31.jpg",
+    "photo-deck-31.jpg": "texture-32.jpg",
+    "photo-deck-32.jpg": "texture-33.jpg",
+    "083e08e9-6383-4160-97d6-bb0167c4735a.png": "texture-34.jpg",
+    "1b160916-127f-4a99-a20a-eea33abc10ea.png": "texture-35.jpg",
+    "295e5b48-2672-4101-8365-b2545257943a.png": "texture-36.jpg",
+    "927d49d4-6278-4a79-86e3-e192a83c49c1.png": "texture-37.jpg",
+    "964f57a3-6252-4928-9315-86d8057e5100.png": "texture-38.jpg"
+  },
+  "handRevision": "anatomical-hand-2"
+}

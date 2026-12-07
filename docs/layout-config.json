@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "projects": {
+    "caffiction": {
+      "width": 1200,
+      "paddingX": 27,
+      "paddingY": 19,
+      "pageGap": 0,
+      "imageWidth": 100,
+      "titleSize": 57,
+      "introSize": 16,
+      "background": "#614d48",
+      "color": "#ffffff",
+      "showType": true,
+      "showTitle": true,
+      "showIntro": true,
+      "showMeta": true,
+      "showVideo": true,
+      "showVideoHeading": true,
+      "showVideoNote": true,
+      "titleEn": "Caffiction",
+      "titleZh": "Caffiction",
+      "summaryEn": "Caffiction is a collaborative 3D animated short about a young designer trapped in overwork and caffeine dependency. Through parallel worlds of late-night work and bodily collapse, it reveals the human cost of relentless productivity.",
+      "summaryZh": "一位年轻设计师依靠咖啡熬过又一个工作之夜。这部小组三维动画短片在现实工作间与超现实的体内世界之间切换，呈现持续追求生产效率所付出的身体代价。",
+      "order": [
+        "header",
+        "meta",
+        "video",
+        "pages"
+      ],
+      "pages": [
+        {
+          "file": "caffiction/portfolio-18.webp",
+          "visible": true
+        },
+        {
+          "file": "caffiction/portfolio-19.webp",
+          "visible": true
+        },
+        {
+          "file": "caffiction/portfolio-20.webp",
+          "visible": true
+        },
+        {
+          "file": "caffiction/portfolio-21.webp",
+          "visible": true
+        },
+        {
+          "file": "caffiction/portfolio-22.webp",
+          "visible": true
+        },
+        {
+          "file": "caffiction/portfolio-23.webp",
+          "visible": true
+        }
+      ]
+    }
+  }
+}

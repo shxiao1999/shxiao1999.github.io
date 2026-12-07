@@ -1,0 +1,21 @@
+const root='assets/blender-sync/';
+export async function loadBlenderScene(){
+ const manifest=await(await fetch(root+'manifest.json')).json();
+ const floats=async f=>{const compressed=typeof DecompressionStream==='function';if(!compressed&&f==='environment.bin'){const chunks=await Promise.all([0,1].map(async i=>{const r=await fetch(root+'environment.chunk-'+i+'.bin');if(!r.ok)throw Error('Scene chunk '+i);return new Uint8Array(await r.arrayBuffer());}));const bytes=new Uint8Array(chunks.reduce((n,c)=>n+c.length,0));let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}return new Float32Array(bytes.buffer);}const r=await fetch((compressed?'assets/runtime/scene/'+f+'.gz':root+f)+'?perf=1');if(!r.ok)throw Error('Scene asset '+f);return new Float32Array(await(compressed?new Response(r.body.pipeThrough(new DecompressionStream('gzip'))):r).arrayBuffer());};
+ const [environment,bottle,complete,parts]=await Promise.all([floats('environment.bin'),floats('bottle.bin'),floats('complete.bin'),Promise.all(manifest.parts.map(async p=>({...p,data:await floats(p.file)})))]);
+ const shadow=new Float32Array(environment.length+parts.reduce((n,p)=>n+p.data.length,0));shadow.set(environment);let offset=environment.length;for(const p of parts){shadow.set(p.data,offset);for(let i=offset;i<offset+p.data.length;i+=9)shadow.set([.4,.4,.4],i+6);offset+=p.data.length;}
+ const {blocks}=await import('./coastal-blocks.js?v=user-sync-1');blocks.forEach((b,i)=>b.z=manifest.buildingZ[i]);
+ return{manifest,environment,bottle,complete,shadow,parts};
+}
+export async function createSyncedPrints(gl,{shader,scene}){
+ const program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,'attribute vec3 p,n;attribute vec2 uv;uniform mat4 vp;varying vec3 normal;varying vec2 t;void main(){normal=n;t=uv;gl_Position=vp*vec4(p,1.);}'));
+ gl.attachShader(program,shader(gl.FRAGMENT_SHADER,'precision mediump float;uniform sampler2D art;uniform float twilight,crop;varying vec3 normal;varying vec2 t;void main(){vec3 c=texture2D(art,crop>.5?fract(t)*vec2(.76,.48)+vec2(.03,.04):t).rgb;float key=max(dot(normalize(normal),normalize(vec3(-.68,.53,.32))),0.);vec3 ambient=mix(vec3(.74,.65,.82),vec3(.40,.49,.78),twilight);gl_FragColor=vec4(c*(ambient+key*vec3(.35,.25,.15)),1.);}'));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+ const attrs=['p','n','uv'].map(k=>gl.getAttribLocation(program,k)),vpLoc=gl.getUniformLocation(program,'vp'),timeLoc=gl.getUniformLocation(program,'twilight');
+ const wake=()=>document.dispatchEvent(new Event('v5-assets-ready'));
+ const parts=scene.parts.map(p=>{const buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,p.data,gl.STATIC_DRAW);return{buffer,crop:p.crop,interior:p.interior,count:p.data.length/9,texture:null,promise:null,source:'assets/runtime/textures/'+p.texture.replace(/\.[^.]+$/,'.webp')};});
+ function load(p){return p.promise??= (async()=>{const img=new Image();img.src=p.source;await img.decode();const texture=gl.createTexture();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texture);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);for(const axis of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,axis,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);p.texture=texture;wake();})();}
+ await Promise.all(parts.filter(p=>!p.interior).map(load));
+ const preload=()=>Promise.all(parts.map(load));
+
+ return{preload,render(vp,twilight,progress){gl.useProgram(program);gl.uniformMatrix4fv(vpLoc,false,vp);gl.uniform1f(timeLoc,twilight);gl.uniform1i(gl.getUniformLocation(program,'art'),0);for(const p of parts){if(!p.texture||(p.interior&&progress<.55))continue;gl.uniform1f(gl.getUniformLocation(program,'crop'),p.crop?1:0);gl.bindBuffer(gl.ARRAY_BUFFER,p.buffer);attrs.forEach((a,i)=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,[3,3,2][i],gl.FLOAT,false,36,[0,12,24][i]);});gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,p.texture);gl.drawArrays(gl.TRIANGLES,0,p.count);}attrs.forEach(a=>gl.disableVertexAttribArray(a));}};
+}
